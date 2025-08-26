@@ -11,10 +11,13 @@ This project is a Node.js application using Express and Redis, with enhanced log
 ## Setup
 
 1. Install dependencies:
+
    ```powershell
    npm install
    ```
+
 2. Start the server:
+
    ```powershell
    npm start
    ```
