@@ -1,8 +1,14 @@
 import express from "express";
 import logger from "./util/logger";
+import { createClient } from "redis";
+
+const PORT = process.env.PORT || 8000;
+const REDIS_PORT = process.env.REDIS_PORT || 6379;
+const REDIS_URL = process.env.REDIS_URL || `redis://localhost:${REDIS_PORT}`;
 
 const app = express();
-const PORT = process.env.PORT || 3000;
+
+const redisClient = createClient({ url: REDIS_URL });
 
 app.get("/", (req, res) => {
   res.send("Hello World!");
