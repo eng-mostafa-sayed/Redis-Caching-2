@@ -7,6 +7,7 @@ const REDIS_PORT = process.env.REDIS_PORT || 6379;
 const REDIS_URL = process.env.REDIS_URL || `redis://localhost:${REDIS_PORT}`;
 
 const app = express();
+app.use(express.json());
 
 const redisClient = createClient({ url: REDIS_URL });
 
