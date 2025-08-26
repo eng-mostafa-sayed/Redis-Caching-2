@@ -1,0 +1,31 @@
+{
+  "name": "redis-caching-2",
+  "version": "1.0.0",
+  "description": "simple redis caching app ",
+  "main": "index.ts",
+  "scripts": {
+    "start": "nodemon src/index.ts",
+    "start:ts": "build && ts-node src/index.ts",
+    "build": "tsc",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "redis",
+    "caching",
+    "node"
+  ],
+  "author": "Mostafa Sayed",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.3.0",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "redis": "^5.8.2",
+    "winston": "^3.17.0"
+  }
+}
