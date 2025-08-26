@@ -25,6 +25,7 @@
     "typescript": "^5.9.2"
   },
   "dependencies": {
+    "helmet": "^8.1.0",
     "redis": "^5.8.2",
     "winston": "^3.17.0"
   }
